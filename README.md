@@ -25,7 +25,7 @@ El proyecto contempla los siguientes componentes principales:
 - 🌐 **Aplicación Web**
 - 📱 **Aplicación Mobile**
 - ⚙️ **Backend y servicios**
-- 🗄️ **Base de datos en la nube**
+- 🗄️ **Persistencia y almacenamiento en Google Drive**
 - 🗺️ **Servicios geoespaciales**
 - 📄 **Documentación técnica y funcional**
 
@@ -48,8 +48,8 @@ El proyecto contempla los siguientes componentes principales:
 ### Backend y datos
 
 - Node.js
-- Supabase
-- Base de datos relacional
+- Google Drive API
+- Almacenamiento mediante XLSX, JSON y WebP
 
 ### Servicios
 
@@ -65,12 +65,58 @@ El proyecto contempla los siguientes componentes principales:
 
 ## 📂 Estructura del repositorio
 
-Actualmente el repositorio contiene la documentación correspondiente a las etapas iniciales del proyecto.
+El repositorio contiene la documentación académica y las evidencias
+del proyecto SIGIOP-MOP, organizadas según las fases del Capstone.
 
 ```text
 CAPSTONE-Grupo2/
+├── Fase_1/
+│   ├── Evidencias_grupales/
+│   └── Evidencias_individuales/
 │
-├── Fase 1/
-│   └── Documentación y evidencias de la primera fase
+├── Fase_2/
+│   ├── Evidencias_grupales/
+│   ├── Evidencias_individuales/
+│   └── Evidencias_proyecto/
+│       ├── Documentacion/
+│       ├── Presentacion/
+│       ├── Sistema/
+│       │   ├── Aplicacion/
+│       │   └── Base_de_datos/
+│       └── 00_Indice_Evidencias.pdf
 │
 └── README.md
+```
+
+### Fase 2
+
+- [Evidencias grupales](Fase_2/Evidencias_grupales/)
+- [Evidencias individuales](Fase_2/Evidencias_individuales/)
+- [Documentacion del proyecto](Fase_2/Evidencias_proyecto/Documentacion/)
+- [Presentacion del proyecto](Fase_2/Evidencias_proyecto/Presentacion/)
+- [Evidencias de aplicacion](Fase_2/Evidencias_proyecto/Sistema/Aplicacion/)
+- [Evidencias de datos](Fase_2/Evidencias_proyecto/Sistema/Base_de_datos/)
+- [Indice de evidencias](Fase_2/Evidencias_proyecto/00_Indice_Evidencias.pdf)
+
+### Mapa de anexos técnicos
+
+| Código | Evidencia | Ubicación |
+| --- | --- | --- |
+| EV-01 | Arquitectura PWA | [Ver PDF](Fase_2/Evidencias_proyecto/Documentacion/EV01_Arquitectura_PWA.pdf) |
+| EV-02 | Persistencia offline y sincronización | [Ver PDF](Fase_2/Evidencias_proyecto/Sistema/Aplicacion/EV02_Offline.pdf) |
+| EV-03 | Modelo de datos y almacenamiento | [Ver PDF](Fase_2/Evidencias_proyecto/Sistema/Base_de_datos/EV03_Modelo_Datos.pdf) |
+| EV-04 | Pruebas, QA y trazabilidad | [Ver PDF](Fase_2/Evidencias_proyecto/Sistema/Aplicacion/EV04_Pruebas_QA.pdf) |
+| EV-05 | Manual operativo Flutter | [Ver PDF](Fase_2/Evidencias_proyecto/Documentacion/EV05_Manual_Flutter.pdf) |
+| EV-06 | Protocolo de prueba en terreno | [Ver PDF](Fase_2/Evidencias_proyecto/Documentacion/EV06_Protocolo_Pendiente.pdf) |
+| EV-07 | Diagramas y contratos técnicos | [Ver PDF](Fase_2/Evidencias_proyecto/Documentacion/EV07_Diagramas_Contratos.pdf) |
+
+### Notas documentales
+
+- El índice PDF original del 18-11-2026 se conserva como
+  evidencia histórica. Las rutas vigentes son las indicadas
+  en este README.
+- La carpeta Base_de_datos contiene evidencias del modelo
+  de datos y almacenamiento, sin implicar la existencia
+  de una base de datos SQL en producción.
+- Los anexos documentales no constituyen por sí solos
+  una certificación de pruebas ejecutadas.
