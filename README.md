@@ -85,6 +85,10 @@ CAPSTONE-Grupo2/
 │       │   └── Base_de_datos/
 │       └── 00_Indice_Evidencias.pdf
 │
+├── Fase_3/
+│   ├── Evidencias_grupales/
+│   └── Evidencias_individuales/
+│
 └── README.md
 ```
 
@@ -120,3 +124,24 @@ CAPSTONE-Grupo2/
   de una base de datos SQL en producción.
 - Los anexos documentales no constituyen por sí solos
   una certificación de pruebas ejecutadas.
+
+---
+
+### Fase 3 — Cierre del proyecto
+
+Evidencias correspondientes al cierre académico del proyecto
+Capstone y presentación final ante la comisión evaluadora
+del 02-12-2026.
+
+#### Evidencias grupales
+
+- [Presentación final del proyecto](Fase_3/Evidencias_grupales/Presentaci%C3%B3n%20Final%20del%20proyecto%20%28Espa%C3%B1ol%29.pptx)
+
+#### Evidencias individuales
+
+| Integrante | Evidencia |
+| --- | --- |
+| Mario Demartini | [Diario de reflexión](Fase_3/Evidencias_individuales/Demartini_Mario_3.1_APT122_DiarioReflexionFase3.docx) |
+| Jaime Maureira | [Diario de reflexión](Fase_3/Evidencias_individuales/Maureira_Jaime_3.1_APT122_DiarioReflexionFase3.docx) |
+| Francisco Ormeño | [Diario de reflexión](Fase_3/Evidencias_individuales/Orme%C3%B1o_Francisco_3.1_APT122_DiarioReflexionFase3.docx) |
+| Hugo Rubilar | [Diario de reflexión](Fase_3/Evidencias_individuales/Rubilar_Hugo_3.1_APT122_DiarioReflexionFase3.docx) |
